@@ -1,0 +1,34 @@
+Package: okpal
+Type: Package
+Title: 'ggplot2' Palettes Based on OKLab
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "Gordon", "Arsenoff",
+      email = "arsenoff@princeton.edu",
+      role = c("aut", "cre")
+    )
+  )
+Description: Does what it says on the tin.
+License: GPL (>= 3)
+Encoding: UTF-8
+LazyData: true
+LazyDataCompression: xz
+Imports:
+    assertthat,
+    colourspace,
+    dplyr,
+    ggplot2,
+    glue,
+    rlang,
+    scales,
+    tidyr,
+    tidyselect
+RoxygenNote: 7.3.2
+Roxygen: list(markdown = TRUE)
+Depends: 
+    R (>= 3.5)
+Suggests: 
+    knitr,
+    rmarkdown
+VignetteBuilder: knitr
