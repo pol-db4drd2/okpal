@@ -1,7 +1,7 @@
 Package: okpal
 Type: Package
 Title: 'ggplot2' Palettes Based on OKLab
-Version: 0.1.0
+Version: 0.1.1
 Authors@R: c(
     person(
       "Gordon", "Arsenoff",
@@ -9,7 +9,7 @@ Authors@R: c(
       role = c("aut", "cre")
     )
   )
-Description: Does what it says on the tin.
+Description: Palettes for use with `ggplot2`, designed for perceptual uniformity using OKLab.
 License: GPL (>= 3)
 Encoding: UTF-8
 LazyData: true
@@ -32,3 +32,4 @@ Suggests:
     knitr,
     rmarkdown
 VignetteBuilder: knitr
+URL: https://pol-db4drd2.github.io/okpal/
