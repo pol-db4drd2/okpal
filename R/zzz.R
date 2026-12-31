@@ -18,6 +18,7 @@ okcols <- function(ell, cee, ach, alpha) {
   paste0(okhex, as.hexmode(round(alpha * 255)))
 }
 
+
 # set steps from and to
 fr_to <- function(n, MIN, MAX, d, eff, begin, end) {
   x <- c(MIN, MAX)
@@ -33,9 +34,9 @@ fr_to <- function(n, MIN, MAX, d, eff, begin, end) {
 #' @return a `numeric` vector of the same length as `x`.
 #' @export
 #' @describeIn Cos cosine of x in degrees
-Cos <- \(x) {cospi(x / 180)}
+Cos <- function(x) {cospi(x / 180)}
 #' @describeIn Cos sine of x in decrees
-Sin <- \(x) {sinpi(x / 180)}
+Sin <- function(x) {sinpi(x / 180)}
 
 assert_zones <- function(x, X) {
   assertthat::assert_that(

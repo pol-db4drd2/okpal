@@ -1,4 +1,4 @@
-# okpal <a href="https://pol-db4drd2.github.io/okpal/"><img src="man/figures/logo.png" align="right" height="139" width="121" alt="okpal website" /></a>
+# okpal <img src="reference/figures/logo.svg" align="right" height="139" />
 
 `okpal` provides a few simple palettes for graphing in `ggplot2`, relying explicitly on [OKLab](https://bottosson.github.io/posts/oklab/) for nice properties like perceptual uniformity and constant chromaticity.
 
