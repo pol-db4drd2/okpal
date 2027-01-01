@@ -1,8 +1,8 @@
-okray <- function(low, high) {
+okray <- function(low, high, n = 257) {
   dn <- colourspace::hex_to_oklab(low)
   up <- colourspace::hex_to_oklab(high)
 
-  ok <- sapply(c("l", "a", "b"), function(x) {seq(dn[[x]], up[[x]], length.out = 257)})
+  ok <- sapply(c("l", "a", "b"), function(x) {seq(dn[[x]], up[[x]], length.out = n)})
 
   colourspace::oklab_to_hex(ok)
 }

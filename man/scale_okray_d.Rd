@@ -12,7 +12,6 @@ scale_color_okray_d(
   low = "#020202",
   high = "#f0d507",
   na.value = "#00000000",
-  guide = "colourbar",
   aesthetics = "color"
 )
 
@@ -22,7 +21,6 @@ scale_colour_okray_d(
   low = "#020202",
   high = "#f0d507",
   na.value = "#00000000",
-  guide = "colourbar",
   aesthetics = "colour"
 )
 
@@ -32,7 +30,6 @@ scale_fill_okray_d(
   low = "#020202",
   high = "#f0d507",
   na.value = "#00000000",
-  guide = "colourbar",
   aesthetics = "fill"
 )
 }
@@ -123,9 +120,6 @@ bounds values with \code{NA}.
 \item{low, high}{Colours for low and high ends of the gradient.}
 
 \item{na.value}{Colour to use for missing values}
-
-\item{guide}{Type of legend. Use \code{"colourbar"} for continuous
-colour bar, or \code{"legend"} for discrete colour legend.}
 
 \item{aesthetics}{Character string or vector of character strings listing the
 name(s) of the aesthetic(s) that this scale works with. This can be useful, for

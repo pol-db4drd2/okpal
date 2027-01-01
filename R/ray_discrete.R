@@ -4,10 +4,15 @@ scale_okray_d <- function(
     low = "#020202",
     high = "#f0d507",
     na.value = "#00000000",
-    guide = "colourbar",
     aesthetics = "fill"
 ) {
-  stop("discrete ray palettes not yet implemented")
+  ggplot2::discrete_scale(
+    aesthetics,
+    name = name,
+    palette = pal_ray_d(high, low), # yes, apparently
+    na.value = na.value,
+    ...
+  )
 }
 
 #' Discrete palettes ranging linearly through the OKLab space
@@ -26,3 +31,8 @@ scale_colour_okray_d <- scale_fact(scale_okray_d, "colour")
 #' @export
 scale_fill_okray_d <- scale_fact(scale_okray_d, "fill")
 
+pal_ray_d <- function(low, high) {
+  funny <- function(n) {okray(low, high, n)}
+
+  scales::new_discrete_palette(funny, "colour")
+}
