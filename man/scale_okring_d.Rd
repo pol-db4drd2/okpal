@@ -36,7 +36,7 @@ scale_color_okring_d(
   direction = 1,
   option = "cool",
   na.value = "#00000000",
-  aesthetics = "color"
+  aesthetics = "colour"
 )
 }
 \arguments{

@@ -1,7 +1,7 @@
 Package: okpal
 Type: Package
 Title: 'ggplot2' Palettes Based on OKLab
-Version: 0.2.1
+Version: 0.3.1
 Authors@R: c(
     person(
       "Gordon", "Arsenoff",
